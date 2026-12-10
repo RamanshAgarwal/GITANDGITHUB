@@ -1,6 +1,6 @@
-# Heptley Careers Website
 
-A simple company careers website built using HTML and CSS.
+
+A simple careers website built using HTML and CSS.
 
 ## Pages
 - Home
